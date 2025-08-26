@@ -1,0 +1,29 @@
+// conversion from Celsius to Fahrenheit
+function celsiusToFahrenheit(celsius) {
+  return (celsius * 9) / 5 + 32;
+}
+
+// conversion from Celsius to Kelvin
+function celsiusToKelvin(celsius) {
+  return celsius + 273.15;
+}
+
+// conversion from Fahrenheit to Celsius
+function fahrenheitToCelsius(fahrenheit) {
+  return ((fahrenheit - 32) * 5) / 9;
+}
+
+// conversion from Fahrenheit to Kelvin
+function fahrenheitToKelvin(fahrenheit) {
+  return ((fahrenheit - 32) * 5) / 9 + 273.15;
+}
+
+// conversion from Kelvin to Celsius
+function kelvinToCelsius(kelvin) {
+  return kelvin - 273.15;
+}
+
+// conversion from Kelvin to Fahrenheit
+function kelvinToFahrenheit(kelvin) {
+  return ((kelvin - 273.15) * 9) / 5 + 32;
+}
